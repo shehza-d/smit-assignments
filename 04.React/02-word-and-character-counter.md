@@ -3,6 +3,8 @@
 **Difficulty:** Very easy  
 **Estimated time:** 15–20 minutes
 
+![assignment preview](./imgs/02-word-and-character-counter.png)
+
 ## Goal
 
 Count the words and characters as the user types.

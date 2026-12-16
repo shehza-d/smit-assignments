@@ -3,6 +3,8 @@
 **Difficulty:** Medium  
 **Estimated time:** 25–35 minutes
 
+![assignment preview](./imgs/09-password-strength-checker.png)
+
 ## Goal
 
 Give simple feedback about a password as the user types.

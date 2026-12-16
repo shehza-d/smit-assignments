@@ -3,6 +3,8 @@
 **Difficulty:** Easy to medium  
 **Estimated time:** 25–35 minutes
 
+![assignment preview](./imgs/08-age-calculator.png)
+
 ## Goal
 
 Calculate a person's approximate age from their birth date.

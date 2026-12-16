@@ -3,6 +3,8 @@
 **Difficulty:** Medium  
 **Estimated time:** 35–50 minutes
 
+![assignment preview](./imgs/11-breathing-timer.png)
+
 ## Goal
 
 Build a simple timer that guides the user through a breathing cycle.

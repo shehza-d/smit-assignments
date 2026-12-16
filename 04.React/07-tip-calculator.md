@@ -3,6 +3,8 @@
 **Difficulty:** Easy to medium  
 **Estimated time:** 25–35 minutes
 
+![assignment preview](./imgs/07-tip-calculator.png)
+
 ## Goal
 
 Calculate the tip and total cost of a bill.

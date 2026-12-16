@@ -3,6 +3,8 @@
 **Difficulty:** Easy  
 **Estimated time:** 20–25 minutes
 
+![assignment preview](./imgs/05-repeat-each-letter.png)
+
 ## Goal
 
 Repeat every letter in the user's text a chosen number of times.

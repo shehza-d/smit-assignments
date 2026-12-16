@@ -3,6 +3,8 @@
 **Difficulty:** Medium  
 **Estimated time:** 30–45 minutes
 
+![assignment preview](./imgs/10-qr-code-generator.png)
+
 ## Goal
 
 Turn text or a web address into a QR code.

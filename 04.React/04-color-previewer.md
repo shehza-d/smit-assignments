@@ -3,6 +3,8 @@
 **Difficulty:** Easy  
 **Estimated time:** 15–25 minutes
 
+![assignment preview](./imgs/04-color-previewer.png)
+
 ## Goal
 
 Let the user enter a color and see a preview of it.

@@ -3,6 +3,8 @@
 **Difficulty:** Easy  
 **Estimated time:** 20–30 minutes
 
+![assignment preview](./imgs/06-simple-unit-converter.png)
+
 ## Goal
 
 Convert a number from one unit to another.

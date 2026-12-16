@@ -3,6 +3,8 @@
 **Difficulty:** Very easy  
 **Estimated time:** 10–15 minutes
 
+![assignment preview](./imgs/01-greeting-generator.png)
+
 ## Goal
 
 Make a page where someone enters their name and sees a friendly greeting.

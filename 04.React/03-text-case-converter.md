@@ -3,6 +3,8 @@
 **Difficulty:** Very easy  
 **Estimated time:** 15–20 minutes
 
+![assignment preview](./imgs/03-text-case-converter.png)
+
 ## Goal
 
 Let the user type text and choose how it should look.
