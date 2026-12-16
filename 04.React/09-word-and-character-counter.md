@@ -1,9 +1,9 @@
-# 02. Word and Character Counter
+# 09. Word and Character Counter
 
-**Difficulty:** Very easy  
+**Difficulty:** Easy  
 **Estimated time:** 15–20 minutes
 
-![assignment preview](./imgs/02-word-and-character-counter.png)
+![assignment preview](./imgs/09-word-and-character-counter.png)
 
 ## Goal
 
@@ -12,8 +12,8 @@ Count the words and characters as the user types.
 ## What to build
 
 - Add a large text input.
-- Show the number of characters.
-- Show the number of words.
+- Count all characters, including spaces and line breaks.
+- Count words separated by whitespace. Ignore leading, trailing and repeated whitespace. For example, “React is fun to learn.” has 5 words and 22 characters.
 - Display zero for both counts when the input is empty.
 - Add a button to clear the text.
 

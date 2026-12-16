@@ -1,9 +1,9 @@
-# 09. Password Strength Checker
+# 13. Password Strength Checker
 
-**Difficulty:** Medium  
+**Difficulty:** Intermediate  
 **Estimated time:** 25–35 minutes
 
-![assignment preview](./imgs/09-password-strength-checker.png)
+![assignment preview](./imgs/13-password-strength-checker.png)
 
 ## Goal
 
@@ -13,7 +13,8 @@ Give simple feedback about a password as the user types.
 
 - Add a password input.
 - Show whether the password is **Weak**, **Okay**, or **Strong**.
-- Use simple rules, such as length and whether it contains a number.
+- Check three rules independently. The password should have at least 8 characters, a digit and an uppercase letter.
+- For a nonempty password, show **Weak** for 0–1 rules met, **Okay** for 2 and **Strong** for 3. Clear the rating when the field is empty.
 - Show which rules the password has met.
 
 ## Optional challenges

@@ -1,9 +1,9 @@
-# 11. Breathing Timer
+# 17. Breathing Timer
 
-**Difficulty:** Medium  
+**Difficulty:** Challenging  
 **Estimated time:** 35–50 minutes
 
-![assignment preview](./imgs/11-breathing-timer.png)
+![assignment preview](./imgs/17-breathing-timer.png)
 
 ## Goal
 
@@ -20,9 +20,11 @@ Build a simple timer that guides the user through a breathing cycle.
 
 - Show the current phase and its countdown.
 - Start the cycle with a **Start** button.
-- Add **Pause** and **Reset** buttons.
+- Make **Pause** freeze the countdown. **Start** should resume from the same second.
+- Make **Reset** stop the timer and return to Inhale at 4 seconds.
 - Begin each phase at 4 seconds.
-- Move to the next phase when the countdown reaches zero.
+- Move to the next phase immediately at zero. A full cycle should take 12 seconds.
+- Prevent repeated clicks on **Start** from speeding up the timer. Clean up the timer when paused, reset or unmounted.
 
 ## Optional challenges
 

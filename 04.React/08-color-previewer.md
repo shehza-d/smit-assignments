@@ -1,9 +1,11 @@
-# 04. Color Previewer
+# 08. Color Previewer
 
 **Difficulty:** Easy  
 **Estimated time:** 15–25 minutes
 
-![assignment preview](./imgs/04-color-previewer.png)
+![assignment preview](./imgs/08-color-previewer.png)
+
+Example link: https://mahad-color-previewer-with-react.surge.sh
 
 ## Goal
 
@@ -14,7 +16,7 @@ Let the user enter a color and see a preview of it.
 - Add an input for a color name or hex value, such as `tomato` or `#6c63ff`.
 - Show a preview box using that color.
 - Display the entered color value beside the box.
-- Show a helpful message if the input is empty.
+- Show a helpful message if the input is empty. For an invalid color, clear the preview and show an error.
 
 ## Optional challenges
 

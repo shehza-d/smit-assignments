@@ -1,9 +1,9 @@
-# 06. Simple Unit Converter
+# 07. Simple Unit Converter
 
 **Difficulty:** Easy  
 **Estimated time:** 20–30 minutes
 
-![assignment preview](./imgs/06-simple-unit-converter.png)
+![assignment preview](./imgs/07-simple-unit-converter.png)
 
 ## Goal
 
@@ -11,8 +11,8 @@ Convert a number from one unit to another.
 
 ## Choose one conversion
 
-- Centimeters to meters, or
-- Celsius to Fahrenheit.
+- Centimeters to meters (`cm / 100`, so 250 cm becomes 2.5 m), or
+- Celsius to Fahrenheit (`°F = °C × 9 / 5 + 32`, so 0°C becomes 32°F).
 
 ## What to build
 

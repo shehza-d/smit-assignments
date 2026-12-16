@@ -1,9 +1,9 @@
-# 10. QR Code Generator
+# 16. QR Code Generator
 
-**Difficulty:** Medium  
+**Difficulty:** Intermediate  
 **Estimated time:** 30–45 minutes
 
-![assignment preview](./imgs/10-qr-code-generator.png)
+![assignment preview](./imgs/16-qr-code-generator.png)
 
 ## Goal
 
@@ -14,7 +14,8 @@ Turn text or a web address into a QR code.
 - Add an input for text or a URL.
 - Add a **Generate QR Code** button.
 - Display the QR code for the entered value.
-- Show a message if the input is empty.
+- Reject blank or whitespace-only input and clear the previous code on error.
+- Scan a generated code and confirm that it contains the submitted text.
 
 ## Notes
 

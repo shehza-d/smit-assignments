@@ -1,9 +1,11 @@
-# 03. Text Case Converter
+# 06. Text Case Converter
 
-**Difficulty:** Very easy  
+**Difficulty:** Easy  
 **Estimated time:** 15–20 minutes
 
-![assignment preview](./imgs/03-text-case-converter.png)
+![assignment preview](./imgs/06-text-case-converter.png)
+
+Example link: https://mahad-case-converter-with-react.surge.sh
 
 ## Goal
 

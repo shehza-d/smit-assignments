@@ -1,14 +1,15 @@
-## **React Exercise: Student Cards**
+# 10. Student Cards
 
-Difficulty: Beginner | Time: 20–30 minutes
+**Difficulty:** Easy  
+**Estimated time:** 20–30 minutes
 
-**Task:** Create a simple Student Directory using React. Display student information from an array of objects using `.map()` and style the cards with basic CSS.
+![assignment preview](./imgs/10-student-cards.jpeg)
 
-![assignment preview](./imgs/02.data-display.jpeg)
+## Goal
 
-Example of the expected output
+Build a student directory from an array of objects.
 
-### **Starter Data**
+## Starter data
 
 ```js
 const students = [
@@ -44,20 +45,20 @@ const students = [
 
 ```
 
-### **Requirements**
+## What to build
 
 1. Create a `StudentCard` component.
 2. Use `.map()` to display all students.
 3. Pass student details through **props**.
 4. Display name, age, course, and city.
-5. Use a unique `key` for each card.
+5. Use `student.id` as the `key` for each card.
 6. Apply basic CSS: padding, border, border-radius, and background color.
 7. Use Flexbox or Grid to arrange cards.
 
-### **Bonus Challenges**
+## Optional challenges
 
 - Display total students using `students.length`.
-- Show `"Adult"` if age is 18 or above.
+- Label students aged 18 or older as “Adult”. Test with a 17-year-old too.
 - Add a button to show/hide student details using `useState`.
 
 **Learning outcomes:** JSX, components, props, `.map()`, keys, conditional rendering, and basic CSS.

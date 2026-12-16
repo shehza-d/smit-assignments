@@ -1,20 +1,15 @@
-## **Assignment: React Counter App**
+# 04. Counter
 
-Create a simple counter application using React event handling and `useState`.
+**Difficulty:** Very easy  
+**Estimated time:** 15–20 minutes
 
-# **Counter App**
+![assignment preview](./imgs/04-counter.png)
 
-```
-0
+## Goal
 
-Increase +    Decrease −
+Create a counter using click handlers and `useState`.
 
-Reset
-```
-
-Interactive example of the expected output.
-
-### **Requirements**
+## What to build
 
 - Display a counter with an initial value of `0`.
 - Create three buttons: Increase, Decrease and Reset.
@@ -23,17 +18,15 @@ Interactive example of the expected output.
 - Reset the counter to 0 when Reset is clicked.
 - Apply basic CSS to style the application.
 
-### **Bonus challenges (optional)**
+## Optional challenges
 
 - Prevent the counter from going below 0.
 - Add another button that increases the counter by 5.
 - Change the counter's text color when its value exceeds 10.
 
-### **Learning resources**
+## Learning resources
 
-- [Responding to Events](https://react.dev/learn?utm_source=chatgpt.com#responding-to-events)
-- [Updating the Screen](https://react.dev/learn?utm_source=chatgpt.com#updating-the-screen)
+- [Responding to Events](https://react.dev/learn#responding-to-events)
+- [Updating the Screen](https://react.dev/learn#updating-the-screen)
 
 **Concepts covered:** `onClick`, event handlers, `useState`, and re-rendering.
-
-**Estimated completion time:** 15–25 minutes.
